@@ -1,0 +1,13 @@
+import React from 'react';
+
+export function Textarea({label, ...props}: React.TextareaHTMLAttributes<HTMLTextAreaElement> & {label: string}) {
+  return (
+    <div className="flex flex-col gap-2">
+      <label className="text-sm font-medium text-slate-400">{label}</label>
+      <textarea
+        {...props}
+        className="w-full bg-slate-950 border border-slate-700 p-3 rounded-xl text-white focus:border-blue-500 focus:outline-none transition-colors min-h-[100px]"
+      />
+    </div>
+  );
+}
